@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Filmmaker Submissions</title>
+  <meta name="description" content="Submit your filmmaking work for review." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="container">
+    <h1>Filmmaker Submission Form</h1>
+    <p>Please complete the form below to submit your work for consideration.</p>
+
+    <!-- IMPORTANT: Replace FORM_ID later -->
+    <form action="https://formspree.io/f/mvzzqlgq" method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="_redirect" value="thank-you.html">
+
+      <label>
+        Full Name *
+        <input type="text" name="name" required />
+      </label>
+
+      <label>
+        Email Address *
+        <input type="email" name="email" required />
+      </label>
+
+      <label>
+        Short Bio *
+        <textarea name="bio" rows="4" required></textarea>
+      </label>
+
+      <label>
+        Education (optional)
+        <textarea name="education" rows="3"></textarea>
+      </label>
+
+      <label>
+        Why should we consider you? *
+        <textarea name="motivation" rows="6" required></textarea>
+      </label>
+
+      <label>
+        Upload files (PDF, JPG, PNG, MP4 — max 10MB each)
+        <input type="file" name="attachments" multiple accept=".pdf,.jpg,.jpeg,.png,.mp4" />
+      </label>
+
+      <label class="checkbox">
+        <input type="checkbox" required />
+        I confirm I own the rights to this content and agree to the Terms & Conditions.
+      </label>
+
+      <button type="submit">Submit Application</button>
+
+    </form>
+  </main>
+
+</body>
+</html>
